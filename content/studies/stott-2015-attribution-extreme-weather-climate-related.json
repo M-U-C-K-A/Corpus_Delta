@@ -54,7 +54,8 @@
 		},
 		{
 			"name": "Francis W. Zwiers",
-			"orcid": "https://orcid.org/0000-0002-8375-5147"
+			"orcid": "https://orcid.org/0000-0002-8375-5147",
+			"affiliation": "Pacific Climate Impacts Consortium"
 		}
 	],
 	"authorCount": 11,
@@ -63,29 +64,27 @@
 	"year": 2015,
 	"type": "article",
 	"typeOverride": "review",
-	"abstract": "Extreme weather and climate‐related events occur in a particular place, by definition, infrequently. It is therefore challenging to detect systematic changes in their occurrence given the relative shortness of observational records. However, there is a clear interest from outside the climate science community in the extent to which recent damaging extreme events can be linked to human‐induced climate change or natural climate variability. Event attribution studies seek to determine to what extent anthropogenic climate change has altered the probability or magnitude of particular events. They have shown clear evidence for human influence having increased the probability of many extremely warm seasonal temperatures and reduced the probability of extremely cold seasonal temperatures in many parts of the world. The evidence for human influence on the probability of extreme precipitation events, droughts, and storms is more mixed. Although the science of event attribution has developed rapidly in recent years, geographical coverage of events remains patchy and based on the interests and capabilities of individual research groups. The development of operational event attribution would allow a more timely and methodical production of attribution assessments than currently obtained on an ad hoc basis. For event attribution assessments to be most useful, remaining scientific uncertainties need to be robustly assessed and the results clearly communicated. This requires the continuing development of methodologies to assess the reliability of event attribution results and further work to understand the potential utility of event attribution for stakeholder groups and decision makers. WIREs Clim Change 2016, 7:23–41. doi: 10.1002/wcc.380 This article is categorized under: Paleoclimates and Current Trends > Detection and Attribution Climate Models and Modeling > Knowledge Generation with Models",
+	"abstract": "Extreme weather and climate-related events occur in a particular place, by definition, infrequently. It is therefore challenging to detect systematic changes in their occurrence given the relative shortness of observational records. However, there is a clear interest from outside the climate science community in the extent to which recent damaging extreme events can be linked to human-induced climate change or natural climate variability. Event attribution studies seek to determine to what extent anthropogenic climate change has altered the probability or magnitude of particular events. They have shown clear evidence for human influence having increased the probability of many extremely warm seasonal temperatures and reduced the probability of extremely cold seasonal temperatures in many parts of the world. The evidence for human influence on the probability of extreme precipitation events, droughts, and storms is more mixed. Although the science of event attribution has developed rapidly in recent years, geographical coverage of events remains patchy and based on the interests and capabilities of individual research groups. The development of operational event attribution would allow a more timely and methodical production of attribution assessments than currently obtained on an ad hoc basis. For event attribution assessments to be most useful, remaining scientific uncertainties need to be robustly assessed and the results clearly communicated. This requires the continuing development of methodologies to assess the reliability of event attribution results and further work to understand the potential utility of event attribution for stakeholder groups and decision makers. WIREs Clim Change 2016, 7:23-41. doi: 10.1002/wcc.380 For further resources related to this article, please visit the WIREs website.",
 	"language": "en",
 	"openAccess": {
 		"isOpen": true,
 		"status": "hybrid",
 		"url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/wcc.380"
 	},
-	"citedByCount": 877,
+	"citedByCount": 968,
 	"openAlexId": "W2220861217",
 	"referencedWorks": [
+		"W38676595",
 		"W76116888",
 		"W112626723",
 		"W179197740",
 		"W603507713",
 		"W649594995",
-		"W752682158",
 		"W792252294",
 		"W1497571021",
 		"W1510795840",
-		"W1548516473",
 		"W1560946750",
 		"W1583401518",
-		"W1637772210",
 		"W1768487093",
 		"W1773518713",
 		"W1906255492",
@@ -95,6 +94,7 @@
 		"W1996746229",
 		"W1998394762",
 		"W1998525562",
+		"W1998897131",
 		"W1999281577",
 		"W2010139431",
 		"W2010408594",
@@ -133,15 +133,15 @@
 		"W2174601942",
 		"W2239287143",
 		"W2268933688",
+		"W2902257453",
+		"W2908557823",
 		"W2910675718",
 		"W2915766470",
 		"W2915924262",
-		"W2915991317",
-		"W2915992703",
 		"W2917144579",
-		"W2924055038",
-		"W3033036704",
-		"W3121939272"
+		"W2920843115",
+		"W3121939272",
+		"W7000533749"
 	],
 	"themes": [
 		"modelisation",
@@ -155,7 +155,7 @@
 	"url": "https://doi.org/10.1002/wcc.380",
 	"provenance": {
 		"source": "openalex",
-		"retrievedAt": "2026-11-16"
+		"retrievedAt": "2026-11-30"
 	},
 	"addedAt": "2026-08-20",
 	"editorial": {},

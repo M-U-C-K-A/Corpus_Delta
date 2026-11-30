@@ -4,7 +4,7 @@
 	"title": "Future climate risk from compound events",
 	"authors": [
 		{
-			"name": "Jakob Zscheischler A",
+			"name": "Jakob Zscheischler",
 			"orcid": "https://orcid.org/0000-0001-6045-1629",
 			"affiliation": "ETH Zurich"
 		},
@@ -68,14 +68,13 @@
 	"language": "en",
 	"openAccess": {
 		"isOpen": true,
-		"status": "bronze",
-		"url": "https://www.nature.com/articles/s41558-018-0156-3.pdf"
+		"status": "green",
+		"url": "https://hdl.handle.net/1871.1/846e7c31-48f1-43e9-8ea1-d29fa3e98cfe"
 	},
-	"citedByCount": 2879,
+	"citedByCount": 3164,
 	"openAlexId": "W2800299140",
 	"referencedWorks": [
 		"W1491718027",
-		"W1497571021",
 		"W1559401033",
 		"W1569716231",
 		"W1656732585",
@@ -118,7 +117,6 @@
 		"W2105117295",
 		"W2107718915",
 		"W2110660663",
-		"W2120012334",
 		"W2125427478",
 		"W2126659049",
 		"W2128175278",
@@ -131,11 +129,11 @@
 		"W2158197749",
 		"W2158512214",
 		"W2172678786",
+		"W2185625794",
 		"W2201240731",
 		"W2253256546",
 		"W2285393853",
 		"W2343155978",
-		"W2491687194",
 		"W2520383628",
 		"W2541124512",
 		"W2543986645",
@@ -160,9 +158,7 @@
 		"W2768544683",
 		"W2769759576",
 		"W2779295731",
-		"W2939474406",
-		"W4239454171",
-		"W4285719527"
+		"W4239454171"
 	],
 	"themes": [
 		"risques",
@@ -176,7 +172,7 @@
 	"url": "https://doi.org/10.1038/s41558-018-0156-3",
 	"provenance": {
 		"source": "openalex",
-		"retrievedAt": "2026-11-16"
+		"retrievedAt": "2026-11-30"
 	},
 	"addedAt": "2026-08-19",
 	"editorial": {},

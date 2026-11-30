@@ -36,7 +36,7 @@
 		"status": "closed",
 		"url": null
 	},
-	"citedByCount": 1211,
+	"citedByCount": 1355,
 	"openAlexId": "W2727165102",
 	"referencedWorks": [
 		"W320003081",
@@ -47,7 +47,6 @@
 		"W1966248760",
 		"W1987317203",
 		"W1989799548",
-		"W1990513740",
 		"W1997946159",
 		"W2001755389",
 		"W2003278149",
@@ -62,27 +61,25 @@
 		"W2165915303",
 		"W2168019066",
 		"W2257522626",
-		"W2329137830",
 		"W2436464338",
 		"W2471764423",
-		"W2476732026",
 		"W2517796793",
 		"W2589703376",
-		"W2731050121",
+		"W4252994218",
 		"W4394186097"
 	],
 	"themes": [
 		"energie"
 	],
 	"sourceTopics": [
-		"Integrated Energy Systems Optimization",
 		"Power Systems and Renewable Energy",
+		"Integrated Energy Systems Optimization",
 		"Electric Vehicles and Infrastructure"
 	],
 	"url": "https://doi.org/10.1038/nenergy.2017.110",
 	"provenance": {
 		"source": "openalex",
-		"retrievedAt": "2026-11-16"
+		"retrievedAt": "2026-11-30"
 	},
 	"addedAt": "2026-08-20",
 	"editorial": {},

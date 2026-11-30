@@ -109,18 +109,17 @@
 	"publisher": "National Academy of Sciences",
 	"year": 2017,
 	"type": "article",
-	"abstract": "Significance Agricultural production is vulnerable to climate change. Understanding climate change, especially the temperature impacts, is critical if policymakers, agriculturalists, and crop breeders are to ensure global food security. Our study, by compiling extensive published results from four analytical methods, shows that independent methods consistently estimated negative temperature impacts on yields of four major crops at the global scale, generally underpinned by similar impacts at country and site scales. Multimethod analyses improved the confidence in assessments of future climate impacts on global major crops, with important implications for developing crop- and region-specific adaptation strategies to ensure future food supply of an increasing world population.",
+	"abstract": "Wheat, rice, maize, and soybean provide two-thirds of human caloric intake. Assessing the impact of global temperature increase on production of these crops is therefore critical to maintaining global food supply, but different studies have yielded different results. Here, we investigated the impacts of temperature on yields of the four crops by compiling extensive published results from four analytical methods: global grid-based and local point-based models, statistical regressions, and field-warming experiments. Results from the different methods consistently showed negative temperature impacts on crop yield at the global scale, generally underpinned by similar impacts at country and site scales. Without CO2 fertilization, effective adaptation, and genetic improvement, each degree-Celsius increase in global mean temperature would, on average, reduce global yields of wheat by 6.0%, rice by 3.2%, maize by 7.4%, and soybean by 3.1%. Results are highly heterogeneous across crops and geographical areas, with some positive impact estimates. Multimethod analyses improved the confidence in assessments of future climate impacts on global major crops and suggest crop- and region-specific adaptation strategies to ensure food security for an increasing world population.",
 	"language": "en",
 	"openAccess": {
 		"isOpen": true,
 		"status": "green",
 		"url": "https://www.ncbi.nlm.nih.gov/pmc/articles/5584412"
 	},
-	"citedByCount": 3610,
+	"citedByCount": 4025,
 	"openAlexId": "W2747319455",
 	"referencedWorks": [
 		"W113286128",
-		"W1588713494",
 		"W1885078460",
 		"W1902852050",
 		"W1972133205",
@@ -139,11 +138,11 @@
 		"W2118604661",
 		"W2118921617",
 		"W2122430292",
+		"W2125225906",
 		"W2127989158",
 		"W2130201759",
 		"W2136819602",
 		"W2144720528",
-		"W2150234230",
 		"W2154888692",
 		"W2161994757",
 		"W2227280755",
@@ -158,12 +157,12 @@
 	"sourceTopics": [
 		"Climate change impacts on agriculture",
 		"Climate variability and models",
-		"Climate Change and Health Impacts"
+		"Climate Change and Environmental Impact"
 	],
 	"url": "https://doi.org/10.1073/pnas.1701762114",
 	"provenance": {
 		"source": "openalex",
-		"retrievedAt": "2026-11-16"
+		"retrievedAt": "2026-11-30"
 	},
 	"addedAt": "2026-11-15",
 	"editorial": {},

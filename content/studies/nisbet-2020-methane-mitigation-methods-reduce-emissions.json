@@ -57,7 +57,8 @@
 			"affiliation": "University of East Anglia"
 		},
 		{
-			"name": "P. T. Griffiths",
+			"name": "Paul Thomas Griffiths",
+			"orcid": "https://orcid.org/0000-0002-1089-340X",
 			"affiliation": "University of Cambridge"
 		},
 		{
@@ -106,14 +107,14 @@
 	"year": 2020,
 	"type": "article",
 	"typeOverride": "review",
-	"abstract": "Abstract The atmospheric methane burden is increasing rapidly, contrary to pathways compatible with the goals of the 2015 United Nations Framework Convention on Climate Change Paris Agreement. Urgent action is required to bring methane back to a pathway more in line with the Paris goals. Emission reduction from “tractable” (easier to mitigate) anthropogenic sources such as the fossil fuel industries and landfills is being much facilitated by technical advances in the past decade, which have radically improved our ability to locate, identify, quantify, and reduce emissions. Measures to reduce emissions from “intractable” (harder to mitigate) anthropogenic sources such as agriculture and biomass burning have received less attention and are also becoming more feasible, including removal from elevated‐methane ambient air near to sources. The wider effort to use microbiological and dietary intervention to reduce emissions from cattle (and humans) is not addressed in detail in this essentially geophysical review. Though they cannot replace the need to reach “net‐zero” emissions of CO 2 , significant reductions in the methane burden will ease the timescales needed to reach required CO 2 reduction targets for any particular future temperature limit. There is no single magic bullet, but implementation of a wide array of mitigation and emission reduction strategies could substantially cut the global methane burden, at a cost that is relatively low compared to the parallel and necessary measures to reduce CO 2 , and thereby reduce the atmospheric methane burden back toward pathways consistent with the goals of the Paris Agreement.",
+	"abstract": "The atmospheric methane burden is increasing rapidly, contrary to pathways compatible with the goals of the 2015 United Nations Framework Convention on Climate Change Paris Agreement. Urgent action is required to bring methane back to a pathway more in line with the Paris goals. Emission reduction from “tractable” (easier to mitigate) anthropogenic sources such as the fossil fuel industries and landfills is being much facilitated by technical advances in the past decade, which have radically improved our ability to locate, identify, quantify, and reduce emissions. Measures to reduce emissions from “intractable” (harder to mitigate) anthropogenic sources such as agriculture and biomass burning have received less attention and are also becoming more feasible, including removal from elevated‐methane ambient air near to sources. The wider effort to use microbiological and dietary intervention to reduce emissions from cattle (and humans) is not addressed in detail in this essentially geophysical review. Though they cannot replace the need to reach “net‐zero” emissions of CO 2, significant reductions in the methane burden will ease the timescales needed to reach required CO 2 reduction targets for any particular future temperature limit. There is no single magic bullet, but implementation of a wide array of mitigation and emission reduction strategies could substantially cut the global methane burden, at a cost that is relatively low compared to the parallel and necessary measures to reduce CO 2, and thereby reduce the atmospheric methane burden back toward pathways consistent with the goals of the Paris Agreement.",
 	"language": "en",
 	"openAccess": {
 		"isOpen": true,
 		"status": "hybrid",
 		"url": "https://agupubs.onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2019RG000675"
 	},
-	"citedByCount": 459,
+	"citedByCount": 480,
 	"openAlexId": "W2999618362",
 	"referencedWorks": [
 		"W97597859",
@@ -123,7 +124,6 @@
 		"W1507241753",
 		"W1539211058",
 		"W1541283053",
-		"W1565074744",
 		"W1649607307",
 		"W1817410551",
 		"W1838764073",
@@ -237,7 +237,6 @@
 		"W2157888735",
 		"W2164917342",
 		"W2165184421",
-		"W2167537396",
 		"W2167840832",
 		"W2167940577",
 		"W2179320533",
@@ -262,7 +261,6 @@
 		"W2403704597",
 		"W2415014459",
 		"W2417215226",
-		"W2418431780",
 		"W2425656308",
 		"W2432848579",
 		"W2439481722",
@@ -282,7 +280,6 @@
 		"W2554596601",
 		"W2556131455",
 		"W2557260710",
-		"W2558874786",
 		"W2561009559",
 		"W2564065614",
 		"W2573821892",
@@ -293,7 +290,6 @@
 		"W2589010058",
 		"W2590054102",
 		"W2593736550",
-		"W2594169965",
 		"W2597406875",
 		"W2598964026",
 		"W2603836813",
@@ -386,7 +382,6 @@
 		"W2913749977",
 		"W2915027405",
 		"W2918780762",
-		"W2921684015",
 		"W2921873930",
 		"W2922515216",
 		"W2923769948",
@@ -418,16 +413,19 @@
 		"W2995526714",
 		"W2997590647",
 		"W3002213296",
+		"W3034225518",
 		"W3043509850",
-		"W3125792824",
+		"W3128464640",
+		"W3188581195",
 		"W3189175503",
 		"W3202731565",
 		"W4235414014",
 		"W4236968522",
 		"W4238100621",
-		"W4285719527",
-		"W4300407496",
-		"W6717900875"
+		"W6717900875",
+		"W6945787449",
+		"W6986427487",
+		"W7036267970"
 	],
 	"themes": [
 		"politiques",
@@ -441,7 +439,7 @@
 	"url": "https://doi.org/10.1029/2019rg000675",
 	"provenance": {
 		"source": "openalex",
-		"retrievedAt": "2026-11-16"
+		"retrievedAt": "2026-11-30"
 	},
 	"addedAt": "2026-08-30",
 	"editorial": {},

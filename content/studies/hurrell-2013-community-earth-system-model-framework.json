@@ -106,14 +106,14 @@
 	"publisher": "American Meteorological Society",
 	"year": 2013,
 	"type": "article",
-	"abstract": "By simulating biogeochemical cycles, the Greenland ice sheet, and more-with reach to the lower thermosphere-this system gives the research community a flexible, state-of-thescience tool for understanding climate variability and change.",
+	"abstract": "The Community Earth System Model (CESM) is a flexible and extensible community tool used to investigate a diverse set of Earth system interactions across multiple time and space scales. This global coupled model significantly extends its predecessor, the Community Climate System Model, by incorporating new Earth system simulation capabilities. These comprise the ability to simulate biogeochemical cycles, including those of carbon and nitrogen, a variety of atmospheric chemistry options, the Greenland Ice Sheet, and an atmosphere that extends to the lower thermosphere. These and other new model capabilities are enabling investigations into a wide range of pressing scientific questions, providing new foresight into possible future climates and increasing our collective knowledge about the behavior and interactions of the Earth system. Simulations with numerous configurations of the CESM have been provided to phase 5 of the Coupled Model Intercomparison Project (CMIP5) and are being analyzed by the broad community of scientists. Additionally, the model source code and associated documentation are freely available to the scientific community to use for Earth system studies, making it a true community tool. This article describes this Earth system model and its various possible configurations, and highlights a number of its scientific capabilities.",
 	"language": "en",
 	"openAccess": {
 		"isOpen": true,
 		"status": "bronze",
 		"url": "https://journals.ametsoc.org/downloadpdf/journals/bams/94/9/bams-d-12-00121.1.pdf"
 	},
-	"citedByCount": 3041,
+	"citedByCount": 3159,
 	"openAlexId": "W2115247641",
 	"referencedWorks": [
 		"W1494023157",
@@ -137,7 +137,6 @@
 		"W1997752402",
 		"W2000187063",
 		"W2001356302",
-		"W2001533294",
 		"W2007804538",
 		"W2010299046",
 		"W2010498097",
@@ -164,7 +163,6 @@
 		"W2063337234",
 		"W2064960533",
 		"W2065094221",
-		"W2066613834",
 		"W2082066121",
 		"W2089418108",
 		"W2092958903",
@@ -176,10 +174,8 @@
 		"W2110669521",
 		"W2115977576",
 		"W2117945336",
-		"W2124731444",
 		"W2125641947",
 		"W2126208974",
-		"W2129031626",
 		"W2130272322",
 		"W2130591164",
 		"W2130871986",
@@ -188,10 +184,8 @@
 		"W2136562363",
 		"W2136881308",
 		"W2139314206",
-		"W2140867951",
 		"W2143513491",
 		"W2145780057",
-		"W2145783057",
 		"W2148343249",
 		"W2151328940",
 		"W2151920264",
@@ -213,9 +207,7 @@
 		"W2170684449",
 		"W2171357716",
 		"W2173744586",
-		"W2239466405",
-		"W2616382558",
-		"W2917223911"
+		"W2616382558"
 	],
 	"themes": [
 		"modelisation"
@@ -228,7 +220,7 @@
 	"url": "https://doi.org/10.1175/bams-d-12-00121.1",
 	"provenance": {
 		"source": "openalex",
-		"retrievedAt": "2026-11-16"
+		"retrievedAt": "2026-11-30"
 	},
 	"addedAt": "2026-08-20",
 	"editorial": {},

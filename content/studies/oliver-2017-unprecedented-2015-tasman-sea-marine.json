@@ -29,7 +29,7 @@
 			"affiliation": "University of Tasmania"
 		},
 		{
-			"name": "CRAIG N. MUNDY",
+			"name": "Craig N. Mundy",
 			"orcid": "https://orcid.org/0000-0002-1945-3750",
 			"affiliation": "University of Tasmania"
 		},
@@ -51,11 +51,9 @@
 		"status": "gold",
 		"url": "https://www.nature.com/articles/ncomms16101.pdf"
 	},
-	"citedByCount": 661,
+	"citedByCount": 694,
 	"openAlexId": "W2735759243",
 	"referencedWorks": [
-		"W198083648",
-		"W956915863",
 		"W1533505259",
 		"W1554992090",
 		"W1560946750",
@@ -72,7 +70,6 @@
 		"W2003411850",
 		"W2006165291",
 		"W2009309272",
-		"W2014042014",
 		"W2014756961",
 		"W2021133565",
 		"W2024966118",
@@ -97,7 +94,6 @@
 		"W2101316138",
 		"W2108313195",
 		"W2108771338",
-		"W2116117038",
 		"W2117651971",
 		"W2126509349",
 		"W2131070146",
@@ -105,7 +101,6 @@
 		"W2143329777",
 		"W2143780283",
 		"W2150313103",
-		"W2165998536",
 		"W2166232337",
 		"W2166807792",
 		"W2167476198",
@@ -116,9 +111,8 @@
 		"W2230443456",
 		"W2343407653",
 		"W2513834328",
-		"W2797602122",
-		"W4243863038",
-		"W4285719527"
+		"W3035904432",
+		"W4243863038"
 	],
 	"themes": [
 		"ocean",
@@ -132,7 +126,7 @@
 	"url": "https://doi.org/10.1038/ncomms16101",
 	"provenance": {
 		"source": "openalex",
-		"retrievedAt": "2026-11-16"
+		"retrievedAt": "2026-11-30"
 	},
 	"addedAt": "2026-08-20",
 	"editorial": {},

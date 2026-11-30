@@ -32,7 +32,7 @@
 			"affiliation": "Risk Management Solutions (United Kingdom)"
 		},
 		{
-			"name": "Dag Lohmann A",
+			"name": "Dag Lohmann",
 			"orcid": "https://orcid.org/0009-0004-6337-4656",
 			"affiliation": "Risk Management Solutions (United Kingdom)"
 		},
@@ -54,11 +54,10 @@
 		"status": "closed",
 		"url": null
 	},
-	"citedByCount": 910,
+	"citedByCount": 1030,
 	"openAlexId": "W2060677109",
 	"referencedWorks": [
 		"W1627726926",
-		"W1967820238",
 		"W1974637537",
 		"W1981646498",
 		"W1990354749",
@@ -84,9 +83,7 @@
 		"W2142914956",
 		"W2176202464",
 		"W2180677008",
-		"W2808995432",
-		"W2939474406",
-		"W3048530688"
+		"W2808995432"
 	],
 	"themes": [
 		"eau",
@@ -100,7 +97,7 @@
 	"url": "https://doi.org/10.1038/nature09762",
 	"provenance": {
 		"source": "openalex",
-		"retrievedAt": "2026-11-16"
+		"retrievedAt": "2026-11-30"
 	},
 	"addedAt": "2026-08-20",
 	"editorial": {},

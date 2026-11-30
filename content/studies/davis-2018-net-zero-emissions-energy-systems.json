@@ -102,14 +102,14 @@
 	"publisher": "American Association for the Advancement of Science",
 	"year": 2018,
 	"type": "review",
-	"abstract": "Path to zero carbon emissions Models show that to avert dangerous levels of climate change, global carbon dioxide emissions must fall to zero later this century. Most of these emissions arise from energy use. Daviset al.review what it would take to achieve decarbonization of the energy system. Some parts of the energy system are particularly difficult to decarbonize, including aviation, long-distance transport, steel and cement production, and provision of a reliable electricity supply. Current technologies and pathways show promise, but integration of now-discrete energy sectors and industrial processes is vital to achieve minimal emissions. Science, this issue p. eaas9793",
+	"abstract": "Some energy services and industrial processes-such as long-distance freight transport, air travel, highly reliable electricity, and steel and cement manufacturing-are particularly difficult to provide without adding carbon dioxide (CO2) to the atmosphere. Rapidly growing demand for these services, combined with long lead times for technology development and long lifetimes of energy infrastructure, make decarbonization of these services both essential and urgent. We examine barriers and opportunities associated with these difficult-to-decarbonize services and processes, including possible technological solutions and research and development priorities. A range of existing technologies could meet future demands for these services and processes without net addition of CO2 to the atmosphere, but their use may depend on a combination of cost reductions via research and innovation, as well as coordinated deployment and integration of operations across currently discrete energy industries.",
 	"language": "en",
 	"openAccess": {
 		"isOpen": true,
 		"status": "green",
 		"url": "https://escholarship.org/content/qt16109441/qt16109441.pdf"
 	},
-	"citedByCount": 2542,
+	"citedByCount": 2781,
 	"openAlexId": "W2811133697",
 	"referencedWorks": [
 		"W343517151",
@@ -124,10 +124,8 @@
 		"W1632274414",
 		"W1898416237",
 		"W1940496428",
-		"W1963523647",
 		"W1963798136",
 		"W1965632437",
-		"W1968531258",
 		"W1969901625",
 		"W1980827044",
 		"W1983586136",
@@ -149,6 +147,7 @@
 		"W2026422785",
 		"W2026810624",
 		"W2028622076",
+		"W2032943062",
 		"W2036920501",
 		"W2040442575",
 		"W2042043328",
@@ -201,11 +200,13 @@
 		"W2514521744",
 		"W2515423874",
 		"W2527013194",
+		"W2547337478",
 		"W2549155768",
 		"W2549401932",
 		"W2550561008",
 		"W2550848807",
 		"W2557578851",
+		"W2586478297",
 		"W2589454867",
 		"W2593464287",
 		"W2600788136",
@@ -217,7 +218,6 @@
 		"W2739025927",
 		"W2740748703",
 		"W2746953174",
-		"W2749447601",
 		"W2763011245",
 		"W2764328814",
 		"W2766922972",
@@ -226,13 +226,16 @@
 		"W2788184393",
 		"W2792589567",
 		"W2801201807",
-		"W3022458141",
 		"W4231389058",
+		"W4231536608",
+		"W4234030167",
 		"W4234671576",
-		"W4242278473",
+		"W4250109047",
 		"W4254693995",
-		"W4285719527",
-		"W4382022684"
+		"W4382022684",
+		"W6959974022",
+		"W6987299314",
+		"W7009075094"
 	],
 	"themes": [
 		"energie",
@@ -240,13 +243,13 @@
 	],
 	"sourceTopics": [
 		"Integrated Energy Systems Optimization",
-		"Climate Change Policy and Economics",
-		"Hybrid Renewable Energy Systems"
+		"Hybrid Renewable Energy Systems",
+		"Climate Change Policy and Economics"
 	],
 	"url": "https://doi.org/10.1126/science.aas9793",
 	"provenance": {
 		"source": "openalex",
-		"retrievedAt": "2026-11-16"
+		"retrievedAt": "2026-11-30"
 	},
 	"addedAt": "2026-11-15",
 	"editorial": {},

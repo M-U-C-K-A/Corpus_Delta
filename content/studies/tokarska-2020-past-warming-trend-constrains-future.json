@@ -51,7 +51,7 @@
 		"status": "gold",
 		"url": "https://doi.org/10.1126/sciadv.aaz9549"
 	},
-	"citedByCount": 768,
+	"citedByCount": 819,
 	"openAlexId": "W3010860482",
 	"referencedWorks": [
 		"W1565512823",
@@ -95,7 +95,6 @@
 		"W2887144228",
 		"W2896053013",
 		"W2914801986",
-		"W2918171564",
 		"W2921025948",
 		"W2943477105",
 		"W2944906277",
@@ -107,7 +106,6 @@
 		"W2986345846",
 		"W2990291368",
 		"W2990720407",
-		"W2998003639",
 		"W3048501727"
 	],
 	"themes": [
@@ -121,7 +119,7 @@
 	"url": "https://doi.org/10.1126/sciadv.aaz9549",
 	"provenance": {
 		"source": "openalex",
-		"retrievedAt": "2026-11-16"
+		"retrievedAt": "2026-11-30"
 	},
 	"addedAt": "2026-11-15",
 	"editorial": {},

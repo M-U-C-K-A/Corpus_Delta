@@ -26,7 +26,7 @@
 		"status": "closed",
 		"url": null
 	},
-	"citedByCount": 714,
+	"citedByCount": 776,
 	"openAlexId": "W3165931591",
 	"referencedWorks": [
 		"W598437",
@@ -41,7 +41,6 @@
 		"W1989849167",
 		"W2008969571",
 		"W2037321678",
-		"W2037458428",
 		"W2046627099",
 		"W2049236891",
 		"W2051188584",
@@ -102,7 +101,7 @@
 	"url": "https://doi.org/10.1002/fee.2359",
 	"provenance": {
 		"source": "openalex",
-		"retrievedAt": "2026-11-16"
+		"retrievedAt": "2026-11-30"
 	},
 	"addedAt": "2026-08-20",
 	"editorial": {},

@@ -93,7 +93,7 @@
 			"affiliation": "Stockholm University"
 		},
 		{
-			"name": "CLAUDIA I. CZIMCZIK",
+			"name": "Claudia I. Czimczik",
 			"orcid": "https://orcid.org/0000-0002-8251-6603",
 			"affiliation": "University of California, Irvine"
 		},
@@ -112,13 +112,12 @@
 	"openAccess": {
 		"isOpen": true,
 		"status": "green",
-		"url": "https://pure.au.dk/portal/en/publications/5350e44e-3657-4e99-87be-5ff1ab390f1a"
+		"url": "https://pure.au.dk/ws/files/200497677/Large_loss_of_CO2_in_winter_observed_across_the_northern_permafrost_region.pdf"
 	},
-	"citedByCount": 502,
+	"citedByCount": 538,
 	"openAlexId": "W2980470687",
 	"referencedWorks": [
 		"W307291483",
-		"W1558918611",
 		"W1796961055",
 		"W1965994801",
 		"W1972486375",
@@ -157,12 +156,14 @@
 		"W2467230637",
 		"W2552109741",
 		"W2614056253",
+		"W2743607692",
 		"W2770624900",
 		"W2789910841",
 		"W2790765982",
 		"W2800163541",
 		"W2886310324",
-		"W4238935538"
+		"W4238935538",
+		"W6959114272"
 	],
 	"themes": [
 		"cryosphere",
@@ -176,7 +177,7 @@
 	"url": "https://doi.org/10.1038/s41558-019-0592-8",
 	"provenance": {
 		"source": "openalex",
-		"retrievedAt": "2026-11-16"
+		"retrievedAt": "2026-11-30"
 	},
 	"addedAt": "2026-11-15",
 	"editorial": {},
