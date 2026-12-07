@@ -24,7 +24,7 @@
 			"affiliation": "The University of Adelaide"
 		},
 		{
-			"name": "Richard Philip Allan",
+			"name": "Richard P. Allan",
 			"orcid": "https://orcid.org/0000-0003-0264-9447",
 			"affiliation": "National Centre for Earth Observation"
 		},
@@ -110,9 +110,9 @@
 	"openAccess": {
 		"isOpen": true,
 		"status": "green",
-		"url": "https://hal.inrae.fr/hal-03838107"
+		"url": "https://research.manchester.ac.uk/en/publications/bc7cf173-1afa-4543-86c9-ad269efa0c21"
 	},
-	"citedByCount": 1075,
+	"citedByCount": 1178,
 	"openAlexId": "W3123398346",
 	"referencedWorks": [
 		"W1515838342",
@@ -125,7 +125,6 @@
 		"W1839089380",
 		"W1874333141",
 		"W1883380602",
-		"W1886232514",
 		"W1899605158",
 		"W1909893181",
 		"W1913200954",
@@ -339,8 +338,7 @@
 		"W3043582013",
 		"W3059780339",
 		"W3134785371",
-		"W3135482466",
-		"W6889989779"
+		"W3135482466"
 	],
 	"themes": [
 		"eau",
@@ -349,12 +347,12 @@
 	"sourceTopics": [
 		"Climate variability and models",
 		"Meteorological Phenomena and Simulations",
-		"Hydrology and Watershed Management Studies"
+		"Climate Change and Environmental Impact"
 	],
 	"url": "https://doi.org/10.1038/s43017-020-00128-6",
 	"provenance": {
 		"source": "openalex",
-		"retrievedAt": "2026-11-16"
+		"retrievedAt": "2026-12-07"
 	},
 	"addedAt": "2026-08-30",
 	"editorial": {},

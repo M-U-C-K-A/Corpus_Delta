@@ -65,11 +65,11 @@
 	"abstract": null,
 	"language": "en",
 	"openAccess": {
-		"isOpen": false,
-		"status": "closed",
-		"url": null
+		"isOpen": true,
+		"status": "green",
+		"url": "https://epic.awi.de/id/eprint/36132/1/Cohenetal_NGeo14.pdf"
 	},
-	"citedByCount": 2633,
+	"citedByCount": 2851,
 	"openAlexId": "W2141442289",
 	"referencedWorks": [
 		"W1490391373",
@@ -77,15 +77,14 @@
 		"W1562537322",
 		"W1605282505",
 		"W1636908153",
+		"W1639784898",
 		"W1675512008",
 		"W1821468575",
 		"W1848408145",
 		"W1913835408",
-		"W1946937358",
 		"W1964459247",
 		"W1964688613",
 		"W1969541607",
-		"W1970658352",
 		"W1971521848",
 		"W1976288778",
 		"W1977279770",
@@ -149,7 +148,6 @@
 		"W2121916131",
 		"W2124901782",
 		"W2125234321",
-		"W2126401154",
 		"W2126919392",
 		"W2128628033",
 		"W2133473407",
@@ -171,9 +169,7 @@
 		"W2171692085",
 		"W2316378793",
 		"W2321811025",
-		"W2332962261",
-		"W2805125996",
-		"W3008104821"
+		"W2332962261"
 	],
 	"themes": [
 		"cryosphere",
@@ -187,7 +183,7 @@
 	"url": "https://doi.org/10.1038/ngeo2234",
 	"provenance": {
 		"source": "openalex",
-		"retrievedAt": "2026-11-16"
+		"retrievedAt": "2026-12-07"
 	},
 	"addedAt": "2026-08-20",
 	"editorial": {},

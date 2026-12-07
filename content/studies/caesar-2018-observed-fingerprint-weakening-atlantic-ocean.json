@@ -37,15 +37,14 @@
 	"abstract": null,
 	"language": "en",
 	"openAccess": {
-		"isOpen": false,
-		"status": "closed",
-		"url": null
+		"isOpen": true,
+		"status": "green",
+		"url": "https://mural.maynoothuniversity.ie/id/eprint/13174/1/CL-geography_observed.pdf"
 	},
-	"citedByCount": 1219,
+	"citedByCount": 1343,
 	"openAlexId": "W2794728810",
 	"referencedWorks": [
 		"W1501961051",
-		"W1608013130",
 		"W1862158195",
 		"W1986954778",
 		"W1987585697",
@@ -104,8 +103,7 @@
 		"W2738916952",
 		"W2749095415",
 		"W2751448001",
-		"W2752993302",
-		"W2924055038"
+		"W2752993302"
 	],
 	"themes": [
 		"ocean",
@@ -119,7 +117,7 @@
 	"url": "https://doi.org/10.1038/s41586-018-0006-5",
 	"provenance": {
 		"source": "openalex",
-		"retrievedAt": "2026-11-16"
+		"retrievedAt": "2026-12-07"
 	},
 	"addedAt": "2026-11-15",
 	"editorial": {},

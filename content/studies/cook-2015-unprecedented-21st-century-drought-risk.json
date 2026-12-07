@@ -31,7 +31,7 @@
 		"status": "gold",
 		"url": "https://doi.org/10.1126/sciadv.1400082"
 	},
-	"citedByCount": 1531,
+	"citedByCount": 1677,
 	"openAlexId": "W2134358106",
 	"referencedWorks": [
 		"W1731032083",
@@ -48,7 +48,6 @@
 		"W2043153600",
 		"W2053452238",
 		"W2057522255",
-		"W2094584957",
 		"W2095874106",
 		"W2096909897",
 		"W2099501065",
@@ -80,7 +79,7 @@
 	"url": "https://doi.org/10.1126/sciadv.1400082",
 	"provenance": {
 		"source": "openalex",
-		"retrievedAt": "2026-11-16"
+		"retrievedAt": "2026-12-07"
 	},
 	"addedAt": "2026-08-20",
 	"editorial": {},

@@ -11,12 +11,12 @@
 		{
 			"name": "Tristram Walsh",
 			"orcid": "https://orcid.org/0000-0002-5227-9432",
-			"affiliation": "Met Office"
+			"affiliation": "International Institute for Applied Systems Analysis"
 		},
 		{
 			"name": "Chris Smith",
 			"orcid": "https://orcid.org/0000-0003-0599-4633",
-			"affiliation": "International Institute for Applied Systems Analysis"
+			"affiliation": "Met Office"
 		},
 		{
 			"name": "William F. Lamb",
@@ -31,7 +31,7 @@
 		{
 			"name": "Christophe Cassou",
 			"orcid": "https://orcid.org/0000-0002-5164-1612",
-			"affiliation": "German Climate Computing Centre"
+			"affiliation": "Laboratoire de Météorologie Dynamique"
 		},
 		{
 			"name": "Mathias Hauser",
@@ -40,12 +40,13 @@
 		},
 		{
 			"name": "Zeke Hausfather",
-			"affiliation": "Centre National de la Recherche Scientifique"
+			"orcid": "https://orcid.org/0000-0002-2926-0581",
+			"affiliation": "Berkeley Earth"
 		},
 		{
 			"name": "June‐Yi Lee",
 			"orcid": "https://orcid.org/0000-0002-3986-9753",
-			"affiliation": "University of Leeds"
+			"affiliation": "Institute for Basic Science"
 		},
 		{
 			"name": "Matthew D. Palmer",
@@ -55,7 +56,7 @@
 		{
 			"name": "Karina von Schuckmann",
 			"orcid": "https://orcid.org/0000-0002-9922-8528",
-			"affiliation": "Met Office"
+			"affiliation": "Mercator Ocean (France)"
 		},
 		{
 			"name": "Aimée B. A. Slangen",
@@ -65,7 +66,7 @@
 		{
 			"name": "Sophie Szopa",
 			"orcid": "https://orcid.org/0000-0002-8641-1737",
-			"affiliation": "Université Paris-Saclay"
+			"affiliation": "Centre National de la Recherche Scientifique"
 		},
 		{
 			"name": "Blair C. Trewin",
@@ -74,22 +75,22 @@
 		},
 		{
 			"name": "Jeongeun Yun",
-			"affiliation": "University of Oxford"
+			"affiliation": "Pusan National University"
 		},
 		{
 			"name": "Nathan P. Gillett",
 			"orcid": "https://orcid.org/0000-0002-2957-0002",
-			"affiliation": "CICERO Center for International Climate Research"
+			"affiliation": "Environment and Climate Change Canada"
 		},
 		{
 			"name": "Stuart Jenkins",
 			"orcid": "https://orcid.org/0000-0003-2284-0302",
-			"affiliation": "Met Office"
+			"affiliation": "University of Oxford"
 		},
 		{
 			"name": "H. Damon Matthews",
 			"orcid": "https://orcid.org/0000-0003-3625-390X",
-			"affiliation": "NOAA National Centers for Environmental Information"
+			"affiliation": "Concordia University"
 		},
 		{
 			"name": "Krishnan Raghavan",
@@ -115,12 +116,10 @@
 		"status": "gold",
 		"url": "https://doi.org/10.5194/essd-18-3889-2026"
 	},
-	"citedByCount": 59,
+	"citedByCount": 82,
 	"openAlexId": "W4396720861",
 	"referencedWorks": [
-		"W1761653152",
 		"W1907369419",
-		"W1970939982",
 		"W1978648105",
 		"W1986916810",
 		"W1996534689",
@@ -203,7 +202,6 @@
 		"W4220743380",
 		"W4226333000",
 		"W4229518129",
-		"W4243719504",
 		"W4254773735",
 		"W4281383245",
 		"W4281383849",
@@ -297,6 +295,7 @@
 		"W4408780210",
 		"W4408883823",
 		"W4408892094",
+		"W4409204355",
 		"W4409363555",
 		"W4409498007",
 		"W4409734071",
@@ -314,6 +313,7 @@
 		"W4416203157",
 		"W4416735693",
 		"W4416793664",
+		"W4416937122",
 		"W6892513165",
 		"W6908262063",
 		"W6908483794",
@@ -350,7 +350,8 @@
 		"W7161002510",
 		"W7162088791",
 		"W7212400558",
-		"W7223671624"
+		"W7223671624",
+		"W7234436377"
 	],
 	"themes": [
 		"observation"
@@ -363,7 +364,7 @@
 	"url": "https://doi.org/10.5194/essd-18-3889-2026",
 	"provenance": {
 		"source": "openalex",
-		"retrievedAt": "2026-11-16"
+		"retrievedAt": "2026-12-07"
 	},
 	"addedAt": "2026-08-20",
 	"editorial": {},

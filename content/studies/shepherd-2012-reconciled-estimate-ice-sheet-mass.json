@@ -107,26 +107,23 @@
 	"publisher": "American Association for the Advancement of Science",
 	"year": 2012,
 	"type": "article",
-	"abstract": "Warming and Melting Mass loss from the ice sheets of Greenland and Antarctica account for a large fraction of global sea-level rise. Part of this loss is because of the effects of warmer air temperatures, and another because of the rising ocean temperatures to which they are being exposed. Joughin et al. (p. 1172 ) review how ocean-ice interactions are impacting ice sheets and discuss the possible ways that exposure of floating ice shelves and grounded ice margins are subject to the influences of warming ocean currents. Estimates of the mass balance of the ice sheets of Greenland and Antarctica have differed greatly—in some cases, not even agreeing about whether there is a net loss or a net gain—making it more difficult to project accurately future sea-level change. Shepherd et al. (p. 1183 ) combined data sets produced by satellite altimetry, interferometry, and gravimetry to construct a more robust ice-sheet mass balance for the period between 1992 and 2011. All major regions of the two ice sheets appear to be losing mass, except for East Antarctica. All told, mass loss from the polar ice sheets is contributing about 0.6 millimeters per year (roughly 20% of the total) to the current rate of global sea-level rise.",
+	"abstract": "Warming and Melting Mass loss from the ice sheets of Greenland and Antarctica account for a large fraction of global sea-level rise. Part of this loss is because of the effects of warmer air temperatures, and another because of the rising ocean temperatures to which they are being exposed. Joughin et al. (p. 1172) review how ocean-ice interactions are impacting ice sheets and discuss the possible ways that exposure of floating ice shelves and grounded ice margins are subject to the influences of warming ocean currents. Estimates of the mass balance of the ice sheets of Greenland and Antarctica have differed greatly—in some cases, not even agreeing about whether there is a net loss or a net gain—making it more difficult to project accurately future sea-level change. Shepherd et al. (p. 1183) combined data sets produced by satellite altimetry, interferometry, and gravimetry to construct a more robust ice-sheet mass balance for the period between 1992 and 2011. All major regions of the two ice sheets appear to be losing mass, except for East Antarctica. All told, mass loss from the polar ice sheets is contributing about 0.6 millimeters per year (roughly 20% of the total) to the current rate of global sea-level rise.",
 	"language": "en",
 	"openAccess": {
 		"isOpen": true,
 		"status": "green",
-		"url": "https://durham-repository.worktribe.com/output/1491868"
+		"url": "https://doi.org/10.25405/ncl.34194972"
 	},
-	"citedByCount": 1602,
+	"citedByCount": 1756,
 	"openAlexId": "W2156567817",
 	"referencedWorks": [
 		"W81220067",
-		"W109497208",
 		"W1480409802",
 		"W1511090058",
-		"W1522296012",
 		"W1591832579",
 		"W1645040370",
 		"W1655224201",
 		"W1656975140",
-		"W1662857152",
 		"W1740832154",
 		"W1841220915",
 		"W1856209453",
@@ -271,13 +268,9 @@
 		"W2167460781",
 		"W2172150668",
 		"W2172192492",
-		"W2267523406",
 		"W2289139437",
-		"W2603552400",
-		"W2612987426",
-		"W2907110490",
-		"W2939474406",
-		"W2996710730"
+		"W2996710730",
+		"W6948681801"
 	],
 	"themes": [
 		"cryosphere"
@@ -290,7 +283,7 @@
 	"url": "https://doi.org/10.1126/science.1228102",
 	"provenance": {
 		"source": "openalex",
-		"retrievedAt": "2026-11-16"
+		"retrievedAt": "2026-12-07"
 	},
 	"addedAt": "2026-08-20",
 	"editorial": {},

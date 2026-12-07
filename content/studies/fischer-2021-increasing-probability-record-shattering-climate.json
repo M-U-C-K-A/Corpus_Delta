@@ -31,13 +31,10 @@
 		"status": "green",
 		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7617090/"
 	},
-	"citedByCount": 761,
+	"citedByCount": 837,
 	"openAlexId": "W3183552297",
 	"referencedWorks": [
-		"W1480526195",
-		"W1532429077",
 		"W1884190228",
-		"W1959213299",
 		"W1967720537",
 		"W1968257597",
 		"W1983079922",
@@ -63,7 +60,6 @@
 		"W2123834969",
 		"W2125634634",
 		"W2140866601",
-		"W2142109881",
 		"W2159686135",
 		"W2161062056",
 		"W2162440908",
@@ -85,7 +81,6 @@
 		"W2963746255",
 		"W2969381256",
 		"W3023590718",
-		"W3088097362",
 		"W4232696684"
 	],
 	"themes": [
@@ -95,12 +90,12 @@
 	"sourceTopics": [
 		"Climate variability and models",
 		"Climate Change and Environmental Impact",
-		"Climate Change and Health Impacts"
+		"Climate Change Policy and Economics"
 	],
 	"url": "https://doi.org/10.1038/s41558-021-01092-9",
 	"provenance": {
 		"source": "openalex",
-		"retrievedAt": "2026-11-16"
+		"retrievedAt": "2026-12-07"
 	},
 	"addedAt": "2026-11-15",
 	"editorial": {},

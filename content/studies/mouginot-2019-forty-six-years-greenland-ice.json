@@ -44,7 +44,7 @@
 			"affiliation": "University of California, Irvine"
 		},
 		{
-			"name": "Michael Wood",
+			"name": "Michael H. Wood",
 			"orcid": "https://orcid.org/0000-0003-3074-7845",
 			"affiliation": "University of California, Irvine"
 		}
@@ -61,26 +61,21 @@
 		"status": "hybrid",
 		"url": "https://doi.org/10.1073/pnas.1904242116"
 	},
-	"citedByCount": 1062,
+	"citedByCount": 1156,
 	"openAlexId": "W2938442499",
 	"referencedWorks": [
-		"W423345203",
-		"W1499549225",
 		"W1841220915",
 		"W1928336562",
 		"W1975119302",
-		"W2003649102",
 		"W2004903486",
 		"W2011716683",
 		"W2016389523",
-		"W2026087292",
 		"W2043125375",
 		"W2048747274",
 		"W2064311963",
 		"W2077199228",
 		"W2096471715",
 		"W2099671695",
-		"W2104706002",
 		"W2107553848",
 		"W2108808592",
 		"W2117296630",
@@ -105,7 +100,6 @@
 		"W2597461121",
 		"W2605225963",
 		"W2605739353",
-		"W2612987426",
 		"W2756297478",
 		"W2762875957",
 		"W2800692516",
@@ -133,7 +127,7 @@
 	"url": "https://doi.org/10.1073/pnas.1904242116",
 	"provenance": {
 		"source": "openalex",
-		"retrievedAt": "2026-11-16"
+		"retrievedAt": "2026-12-07"
 	},
 	"addedAt": "2026-11-15",
 	"editorial": {},

@@ -98,15 +98,14 @@
 	"language": "en",
 	"openAccess": {
 		"isOpen": true,
-		"status": "bronze",
-		"url": "https://www.nature.com/articles/nature14338.pdf"
+		"status": "green",
+		"url": "https://dspace.library.uu.nl/handle/1874/330256"
 	},
-	"citedByCount": 4100,
+	"citedByCount": 4504,
 	"openAlexId": "W2009225674",
 	"referencedWorks": [
 		"W1496360119",
 		"W1508480791",
-		"W1533724754",
 		"W1581204067",
 		"W1630186597",
 		"W1902703596",
@@ -192,7 +191,9 @@
 		"W2259380578",
 		"W2518172084",
 		"W2915278450",
-		"W2986345846"
+		"W2986345846",
+		"W4237935652",
+		"W4252322578"
 	],
 	"themes": [
 		"cryosphere",
@@ -206,7 +207,7 @@
 	"url": "https://doi.org/10.1038/nature14338",
 	"provenance": {
 		"source": "openalex",
-		"retrievedAt": "2026-11-16"
+		"retrievedAt": "2026-12-07"
 	},
 	"addedAt": "2026-08-19",
 	"editorial": {
